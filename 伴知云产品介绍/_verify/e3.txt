@@ -1,0 +1,2 @@
+[safe-delete][diag] genie-trash failed: exit=1 bin=D:\白欲度\workbuddy\resources\vendor\genie-trash/win32-x64.exe path=/d/伴知云/伴知云产品介绍/伴知云产品介绍.pptx stderr=ERROR d:\伴知云\伴知云产品介绍\伴知云产品介绍.pptx: Error during a `trash` operation: Unknown { description: "Some operations were aborted" }
+[safe-delete][SAFE_DELETE_FAIL_CLOSED] {"target":"../伴知云产品介绍.pptx","reason":"trash-failed","trashBin":"D:\\白欲度\\workbuddy\\resources\\vendor\\genie-trash/win32-x64.exe","genieTrashDir":"D:\\白欲度\\workbuddy\\resources\\vendor\\genie-trash"}

@@ -1,0 +1,19 @@
+<Slide style={{
+  width: 1280, height: 720,
+  background: '#FFFFFF',
+  padding: '60px 60px',
+  flexDirection: 'column',
+  justifyContent: 'center',
+  fontFamily: 'Microsoft YaHei',
+  position: 'relative'
+}}>
+  <Box style={{ position: 'absolute', left: 0, top: 0, width: 14, height: 720, background: '#E9F3F9' }} />
+  <Box style={{ position: 'absolute', right: -140, bottom: -180, width: 460, height: 460, borderRadius: 230, border: '1px solid #E9F3F9' }} />
+  <Box style={{ position: 'relative', zIndex: 1, width: 1040, flexDirection: 'column', gap: 24 }}>
+    <Text style={{ fontSize: 72, fontFamily: 'SimSun', fontWeight: 'bold', color: '#356A8C', lineHeight: 1.2 }}>让教育抵达每一个课桌</Text>
+    <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#2B3641', lineHeight: 1.3 }}>伴知云 · 轻量化学情跟踪智能体</Text>
+    <Box style={{ width: '100%', height: 1, background: '#E5ECF2' }} />
+    <Text style={{ fontSize: 20, color: '#57646F', lineHeight: 1.55 }}>把一张错题照片，变成能打印、能追踪、能诊断的教学材料</Text>
+    <Text style={{ fontSize: 14, color: '#57646F', lineHeight: 1.4, marginTop: 26 }}>AI 青年行——2026 高校好事计划　|　公益教育参赛作品　|　个人作品　|　2026 年 11 月</Text>
+  </Box>
+</Slide>
